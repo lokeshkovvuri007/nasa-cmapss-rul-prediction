@@ -32,5 +32,9 @@ This project uses the **FD001** subset from the official **NASA PCoE Turbofan En
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15346912.svg)](https://doi.org/10.5281/zenodo.15346912)
 
 > **Citation:** National Aeronautics and Space Administration. (2008). *PCoE Turbofan Engine Degradation Simulation* [Dataset]. NASA Diagnostics and Prognostics Group. https://doi.org/10.5281/zenodo.15346912
+> 
+> ## Future Work
+- Experiment with piecewise linear RUL capping (e.g., capping RUL at 125 cycles).
+- Evaluate the final tuned pipeline on the official `test_FD001.txt` and `RUL_FD001.txt` benchmark files.
 ## Tech Stack
 Python · Pandas · NumPy · Scikit-learn · XGBoost · CatBoost · Matplotlib · Seaborn
